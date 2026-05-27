@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mijn filmlijst</title>
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <body>
+
+    <header class="app-header">
+      <h1>Mijn filmlijst</h1>
+      <p>mijn favoriete fikms en series</p>
+    </header>
+
+    <form id="film-formulier" class="formulier-kaart">
+      <fieldset>
+        <legend>film of serie toevoegen</legend>
+        <div class="formulier-rij">
+          <input type="text" id="titel" placeholder="titel" required />
+          <input type="text" id="genre" placeholder="genre" required />
+        </div>
+        <div class="formulier-rij-onder">
+          <input type="text" id="jaar" placeholder="jaar" required />
+          <input type="text" id="seizoenen" placeholder="seizoenen (optioneel)" />
+          <button type="submit">toevoegen</button>
+        </div>
+      </fieldset>
+    </form>
+
+    <section class="statistieken">
+      <article class="stat">
+        <p class="stat-label">totaal</p>
+        <p class="stat-waarde" id="stat-totaal">0</p>
+      </article>
+      <article class="stat">
+        <p class="stat-label">films</p>
+        <p class="stat-waarde" id="stat-films">0</p>
+      </article>
+      <article class="stat">
+        <p class="stat-label">series</p>
+        <p class="stat-waarde" id="stat-series">0</p>
+      </article>
+    </section>
+
+    <p class="sectie-label">jouw lijst</p>
+    <ul class="film-lijst" id="film-lijst"></ul>
+
+    <script type="module" src="/src/main.js"></script>
+
+  </body>
+</html>
